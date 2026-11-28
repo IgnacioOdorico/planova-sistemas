@@ -768,6 +768,15 @@ button { cursor: pointer; }
 @media (max-width: 959.98px) {
   .circuits { opacity: .35; }
 }
+/* Desktop nav: never wrap a link onto two lines; tighten spacing on mid widths. */
+@media (min-width: 960px) {
+  .nav-list > li > a, .mega-toggle, .header-cta { white-space: nowrap; }
+}
+@media (min-width: 960px) and (max-width: 1239.98px) {
+  .nav-list > li > a, .mega-toggle { padding-inline: 7px; font-size: .84rem; }
+  .nav { margin-left: 16px; }
+  .header-cta { padding-inline: 14px; font-size: .84rem; }
+}
 
 .hero-grid {
   position: relative;

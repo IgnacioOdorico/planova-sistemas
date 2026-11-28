@@ -1,0 +1,14 @@
+{
+  "name": "Planova Sistemas",
+  "short_name": "Planova",
+  "description": "Sistemas para comercios: pedidos online, turnos, stock, caja y atención por WhatsApp.",
+  "lang": "es-AR",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFF7EE",
+  "icons": [
+    { "src": "assets/img/favicon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
